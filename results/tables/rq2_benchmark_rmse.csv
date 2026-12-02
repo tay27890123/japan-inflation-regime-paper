@@ -1,0 +1,4 @@
+horizon,months before,months after,RW before,RW after,AR before,AR after,RW after/before,AR after/before,AR/RW before,AR/RW after
+1,115,49,0.12,0.23,0.12,0.19,1.89,1.58,1.0,0.83
+3,115,49,0.24,0.59,0.24,0.51,2.44,2.17,0.99,0.88
+6,115,49,0.38,1.06,0.39,1.03,2.8,2.65,1.02,0.97
